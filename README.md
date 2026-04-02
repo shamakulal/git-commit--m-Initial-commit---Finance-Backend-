@@ -210,9 +210,7 @@ Security Features
 
 ---
 
-
-
- Create `.env` file
+Create `.env` file
 
 ```
 MONGO_URI=your_mongodb_connection_string
@@ -222,7 +220,7 @@ PORT=5000
 
 ---
 
- Run the server
+Run the server
 
 ```
 nodemon server.js
@@ -233,5 +231,3 @@ nodemon server.js
 Author: Shama
 
 ---
-
-

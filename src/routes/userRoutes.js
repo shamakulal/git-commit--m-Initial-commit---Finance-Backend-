@@ -9,7 +9,6 @@ const { createUser, getUsers, loginUser } = require("../controllers/userControll
 router.post("/", createUser);
 router.post("/login", loginUser);
 
-// ✅ ONLY THIS (protected)
 router.get("/", protect, authorize("admin"), getUsers);
 
 module.exports = router;

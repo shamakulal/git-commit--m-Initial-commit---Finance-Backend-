@@ -5,7 +5,7 @@ exports.createRecord = async (req, res) => {
   try {
     const record = await Record.create({
       ...req.body,
-      user: req.user.id, // from token
+      user: req.user.id, 
     });
 
     res.status(201).json(record);
@@ -40,7 +40,7 @@ exports.getRecords = async (req, res) => {
 exports.updateRecord = async (req, res) => {
   try {
     const record = await Record.findOneAndUpdate(
-      { _id: req.params.id, user: req.user.id }, // 🔐 ownership check
+      { _id: req.params.id, user: req.user.id }, 
       req.body,
       { returnDocument: "after" }
     );
@@ -60,7 +60,7 @@ exports.deleteRecord = async (req, res) => {
   try {
     const record = await Record.findOneAndDelete({
       _id: req.params.id,
-      user: req.user.id, // 🔐 ownership check
+      user: req.user.id, 
     });
 
     if (!record) {
